@@ -1,7 +1,10 @@
 # Integrated Courier Planner
 
 **Course:** Design and Analysis of Algorithms (Lab Project)
-**Name:** _<your name>_  **Roll No.:** _<your roll number>_  **Date:** _<submission date>_
+
+**Name:** Nayan Yogesh Chavare
+
+**Roll No.:** 2501840021
 
 A Python application that plans a delivery trip for a courier van by joining the
 algorithms from the earlier labs:
