@@ -1,7 +1,8 @@
 # Integrated Courier Planner - Final Report
 
-**Name:** _<your name>_  **Roll No.:** _<your roll number>_
-**Repository / submission:** _<GitHub link or zip name>_
+**Name:** Nayan Yogesh Chavare
+
+**Roll No.:** 2501840021
 
 ## 1. Introduction
 
