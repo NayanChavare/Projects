@@ -1,0 +1,77 @@
+Dataset: medium  |  nodes: 40  |  parcels: 100
+
+================ TRIP 1 ================
+
+STEP 1 - Parcels sorted by deadline (merge sort), first 10:
+ID       Dest  Wt(kg)  Prio  DL(h)  Value
+-----------------------------------------
+P0040      16       3     1      2     21
+P0076       5       1     3      3     41
+P0062      15       2     2      3     31
+P0007      18      15     1      3     21
+P0046      21      14     1      3     21
+P0003      39       4     5      4     61
+P0039       1       7     5      4     61
+P0043      29       9     5      4     61
+P0036       8       2     1      4     21
+P0055      15      12     4      6     50
+... (90 more)
+
+STEP 2 - Knapsack DP on the 25 most urgent parcels (van capacity = 100 kg)
+
+Selected parcels:
+ID       Dest  Wt(kg)  Prio  DL(h)  Value
+-----------------------------------------
+P0040      16       3     1      2     21
+P0076       5       1     3      3     41
+P0062      15       2     2      3     31
+P0003      39       4     5      4     61
+P0039       1       7     5      4     61
+P0043      29       9     5      4     61
+P0036       8       2     1      4     21
+P0055      15      12     4      6     50
+P0035      12       4     1      7     20
+P0098      10       9     4      8     50
+P0097      12       9     3      9     39
+P0051       2      12     5     10     59
+P0079      24       7     4     10     49
+P0037       2       6     3     10     39
+P0059       3       7     4     12     49
+P0100      33       5     2     12     29
+
+Parcels loaded : 16
+Total weight   : 99 / 100 kg
+Total value    : 681
+
+STEP 3 - Dijkstra shortest distance from depot to each stop:
+  Depot ->   1:  123.53 km   path: 0 -> 30 -> 12 -> 15 -> 1
+  Depot ->   2:   75.09 km   path: 0 -> 30 -> 25 -> 14 -> 2
+  Depot ->   3:   71.75 km   path: 0 -> 39 -> 3
+  Depot ->   5:  102.16 km   path: 0 -> 23 -> 5
+  Depot ->   8:   15.52 km   path: 0 -> 8
+  Depot ->  10:   36.17 km   path: 0 -> 36 -> 10
+  Depot ->  12:   46.80 km   path: 0 -> 30 -> 12
+  Depot ->  15:   66.30 km   path: 0 -> 30 -> 12 -> 15
+  Depot ->  16:   45.07 km   path: 0 -> 30 -> 16
+  Depot ->  24:   94.94 km   path: 0 -> 8 -> 31 -> 24
+  Depot ->  29:  106.87 km   path: 0 -> 23 -> 29
+  Depot ->  33:   72.06 km   path: 0 -> 39 -> 33
+  Depot ->  39:   46.07 km   path: 0 -> 39
+
+STEP 4 - Nearest neighbour visiting order:
+  0 -> 8 -> 39 -> 3 -> 33 -> 2 -> 12 -> 16 -> 10 -> 15 -> 1 -> 29 -> 5 -> 24 -> 0
+
+Full road route (22 nodes):
+  0 -> 8 -> 39 -> 3 -> 33 -> 27 -> 2 -> 34 -> 12 -> 16 -> 10 -> 16 -> 12 -> 15 -> 1 -> 29 -> 5 -> 18 -> 24 -> 31 -> 8 -> 0
+
+Total route length (from distance matrix)  : 451.79 km
+Total route length (adding road by road)   : 451.79 km
+
+Runtime of each step:
+  sorting   :     0.177 ms
+  knapsack  :     0.185 ms
+  dijkstra  :     0.621 ms
+  tsp       :     0.046 ms
+
+Route picture saved to outputs/route_medium_trip1.png
+Parcels left after trip 1: 84

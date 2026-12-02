@@ -1,0 +1,14 @@
+test_dijkstra_equals_floyd_warshall (test_all.TestGraph.test_dijkstra_equals_floyd_warshall) ... ok
+test_dp_equals_brute_force (test_all.TestKnapsack.test_dp_equals_brute_force) ... ok
+test_nothing_fits (test_all.TestKnapsack.test_nothing_fits) ... ok
+test_full_pipeline (test_all.TestRoute.test_full_pipeline) ... ok
+test_nn_is_valid_and_not_far_from_optimal (test_all.TestRoute.test_nn_is_valid_and_not_far_from_optimal) ... 
+  worst NN / optimal ratio over 10 tests: 1.137
+ok
+test_all_sorts_match_builtin (test_all.TestSorting.test_all_sorts_match_builtin) ... ok
+test_empty_and_single (test_all.TestSorting.test_empty_and_single) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.099s
+
+OK

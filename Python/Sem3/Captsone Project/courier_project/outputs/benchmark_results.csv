@@ -1,0 +1,72 @@
+test,size,algorithm,time_ms
+sorting,10,insertion sort,0.0063
+sorting,10,merge sort,0.0117
+sorting,10,quick sort,0.0123
+sorting,10,Python sorted(),0.0018
+sorting,50,insertion sort,0.0916
+sorting,50,merge sort,0.0877
+sorting,50,quick sort,0.1055
+sorting,50,Python sorted(),0.0082
+sorting,100,insertion sort,0.357
+sorting,100,merge sort,0.2013
+sorting,100,quick sort,0.2289
+sorting,100,Python sorted(),0.0188
+sorting,500,insertion sort,8.6989
+sorting,500,merge sort,1.3081
+sorting,500,quick sort,1.329
+sorting,500,Python sorted(),0.1347
+sorting,1000,insertion sort,22.0864
+sorting,1000,merge sort,1.6664
+sorting,1000,quick sort,1.8401
+sorting,1000,Python sorted(),0.1731
+sorting,2000,insertion sort,84.6204
+sorting,2000,merge sort,3.6511
+sorting,2000,quick sort,3.632
+sorting,2000,Python sorted(),0.4146
+sorting,3000,insertion sort,202.5497
+sorting,3000,merge sort,5.7132
+sorting,3000,quick sort,4.8644
+sorting,3000,Python sorted(),0.6744
+knapsack vs n (W=200),10,DP,0.1298
+knapsack vs n (W=200),25,DP,0.3353
+knapsack vs n (W=200),50,DP,0.6889
+knapsack vs n (W=200),100,DP,1.3725
+knapsack vs n (W=200),200,DP,2.7766
+knapsack vs n (W=200),400,DP,6.6784
+knapsack vs capacity (n=100),50,DP,0.5661
+knapsack vs capacity (n=100),100,DP,0.9241
+knapsack vs capacity (n=100),200,DP,2.004
+knapsack vs capacity (n=100),400,DP,3.1179
+knapsack vs capacity (n=100),800,DP,6.5066
+knapsack vs capacity (n=100),1600,DP,14.3866
+dijkstra single source,20,Dijkstra (heap),0.0126
+dijkstra single source,50,Dijkstra (heap),0.0335
+dijkstra single source,100,Dijkstra (heap),0.0739
+dijkstra single source,200,Dijkstra (heap),0.1556
+dijkstra single source,500,Dijkstra (heap),0.5305
+dijkstra single source,1000,Dijkstra (heap),1.1642
+dijkstra single source,2000,Dijkstra (heap),2.9154
+full pipeline,small,sorting,0.0235
+full pipeline,small,knapsack,0.0712
+full pipeline,small,dijkstra,0.0774
+full pipeline,small,tsp,0.0067
+full pipeline,medium,sorting,0.2152
+full pipeline,medium,knapsack,0.3024
+full pipeline,medium,dijkstra,0.6781
+full pipeline,medium,tsp,0.0246
+full pipeline,large,sorting,3.0622
+full pipeline,large,knapsack,0.5132
+full pipeline,large,dijkstra,5.287
+full pipeline,large,tsp,0.0417
+stops (500 nodes),5,distance matrix (Dijkstra x k),3.1458
+stops (500 nodes),5,nearest neighbour,0.0029
+stops (500 nodes),10,distance matrix (Dijkstra x k),6.0496
+stops (500 nodes),10,nearest neighbour,0.0063
+stops (500 nodes),20,distance matrix (Dijkstra x k),11.2778
+stops (500 nodes),20,nearest neighbour,0.0185
+stops (500 nodes),40,distance matrix (Dijkstra x k),22.0082
+stops (500 nodes),40,nearest neighbour,0.0591
+stops (500 nodes),80,distance matrix (Dijkstra x k),56.6786
+stops (500 nodes),80,nearest neighbour,0.2143
+stops (500 nodes),160,distance matrix (Dijkstra x k),89.4114
+stops (500 nodes),160,nearest neighbour,0.859

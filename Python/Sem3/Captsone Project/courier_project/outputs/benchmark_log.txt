@@ -1,0 +1,25 @@
+Test 1: sorting ...
+  n=10    insertion=    0.006 ms  merge=  0.012 ms  quick=  0.012 ms
+  n=50    insertion=    0.092 ms  merge=  0.088 ms  quick=  0.106 ms
+  n=100   insertion=    0.357 ms  merge=  0.201 ms  quick=  0.229 ms
+  n=500   insertion=    8.699 ms  merge=  1.308 ms  quick=  1.329 ms
+  n=1000  insertion=   22.086 ms  merge=  1.666 ms  quick=  1.840 ms
+  n=2000  insertion=   84.620 ms  merge=  3.651 ms  quick=  3.632 ms
+  n=3000  insertion=  202.550 ms  merge=  5.713 ms  quick=  4.864 ms
+Test 2: knapsack ...
+  done
+Test 3: Dijkstra ...
+  V=20       0.013 ms
+  V=50       0.034 ms
+  V=100      0.074 ms
+  V=200      0.156 ms
+  V=500      0.530 ms
+  V=1000     1.164 ms
+  V=2000     2.915 ms
+Test 4: full pipeline ...
+  small   sorting=0.024 ms  knapsack=0.071 ms  dijkstra=0.077 ms  tsp=0.007 ms
+  medium  sorting=0.215 ms  knapsack=0.302 ms  dijkstra=0.678 ms  tsp=0.025 ms
+  large   sorting=3.062 ms  knapsack=0.513 ms  dijkstra=5.287 ms  tsp=0.042 ms
+Test 5: number of stops ...
+
+Saved outputs/benchmark_results.csv and chart PNG files.

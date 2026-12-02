@@ -1,0 +1,199 @@
+Dataset: small  |  nodes: 12  |  parcels: 15
+
+================ TRIP 1 ================
+
+STEP 1 - Parcels sorted by deadline (merge sort), first 10:
+ID       Dest  Wt(kg)  Prio  DL(h)  Value
+-----------------------------------------
+P0007       5      15     1      3     21
+P0003      10       4     5      4     61
+P0009       7      15     5     12     59
+P0013       9      11     5     13     58
+P0011       1       3     3     13     38
+P0010       9       3     2     16     28
+P0002       3      12     3     18     37
+P0015       6      13     5     24     56
+P0005      11       7     5     25     55
+P0012       3       9     5     25     55
+... (5 more)
+
+STEP 2 - Knapsack DP on the 15 most urgent parcels (van capacity = 40 kg)
+
+Selected parcels:
+ID       Dest  Wt(kg)  Prio  DL(h)  Value
+-----------------------------------------
+P0003      10       4     5      4     61
+P0013       9      11     5     13     58
+P0011       1       3     3     13     38
+P0010       9       3     2     16     28
+P0005      11       7     5     25     55
+P0012       3       9     5     25     55
+P0001       1       2     1     25     15
+
+Parcels loaded : 7
+Total weight   : 39 / 40 kg
+Total value    : 310
+
+STEP 3 - Dijkstra shortest distance from depot to each stop:
+  Depot ->   1:  114.34 km   path: 0 -> 7 -> 2 -> 1
+  Depot ->   3:   65.20 km   path: 0 -> 8 -> 3
+  Depot ->   9:  144.06 km   path: 0 -> 7 -> 2 -> 9
+  Depot ->  10:   41.51 km   path: 0 -> 10
+  Depot ->  11:  116.42 km   path: 0 -> 7 -> 5 -> 11
+
+STEP 4 - Nearest neighbour visiting order:
+  0 -> 10 -> 3 -> 11 -> 1 -> 9 -> 0
+
+Full road route (11 nodes):
+  0 -> 10 -> 7 -> 3 -> 5 -> 11 -> 1 -> 9 -> 2 -> 7 -> 0
+
+Total route length (from distance matrix)  : 386.61 km
+Total route length (adding road by road)   : 386.61 km
+
+Runtime of each step:
+  sorting   :     0.028 ms
+  knapsack  :     0.048 ms
+  dijkstra  :     0.067 ms
+  tsp       :     0.009 ms
+
+Route picture saved to outputs/route_small_trip1.png
+Parcels left after trip 1: 8
+
+================ TRIP 2 ================
+
+STEP 1 - Parcels sorted by deadline (merge sort), first 10:
+ID       Dest  Wt(kg)  Prio  DL(h)  Value
+-----------------------------------------
+P0007       5      15     1      3     21
+P0009       7      15     5     12     59
+P0002       3      12     3     18     37
+P0015       6      13     5     24     56
+P0008       6       8     3     26     35
+P0004      10      11     2     29     24
+P0006       9      15     4     34     43
+P0014       8      13     4     35     43
+
+STEP 2 - Knapsack DP on the 8 most urgent parcels (van capacity = 40 kg)
+
+Selected parcels:
+ID       Dest  Wt(kg)  Prio  DL(h)  Value
+-----------------------------------------
+P0009       7      15     5     12     59
+P0002       3      12     3     18     37
+P0015       6      13     5     24     56
+
+Parcels loaded : 3
+Total weight   : 40 / 40 kg
+Total value    : 152
+
+STEP 3 - Dijkstra shortest distance from depot to each stop:
+  Depot ->   3:   65.20 km   path: 0 -> 8 -> 3
+  Depot ->   6:  126.66 km   path: 0 -> 6
+  Depot ->   7:   41.17 km   path: 0 -> 7
+
+STEP 4 - Nearest neighbour visiting order:
+  0 -> 7 -> 3 -> 6 -> 0
+
+Full road route (5 nodes):
+  0 -> 7 -> 3 -> 6 -> 0
+
+Total route length (from distance matrix)  : 287.10 km
+Total route length (adding road by road)   : 287.10 km
+
+Runtime of each step:
+  sorting   :     0.013 ms
+  knapsack  :     0.026 ms
+  dijkstra  :     0.060 ms
+  tsp       :     0.008 ms
+
+Route picture saved to outputs/route_small_trip2.png
+Parcels left after trip 2: 5
+
+================ TRIP 3 ================
+
+STEP 1 - Parcels sorted by deadline (merge sort), first 10:
+ID       Dest  Wt(kg)  Prio  DL(h)  Value
+-----------------------------------------
+P0007       5      15     1      3     21
+P0008       6       8     3     26     35
+P0004      10      11     2     29     24
+P0006       9      15     4     34     43
+P0014       8      13     4     35     43
+
+STEP 2 - Knapsack DP on the 5 most urgent parcels (van capacity = 40 kg)
+
+Selected parcels:
+ID       Dest  Wt(kg)  Prio  DL(h)  Value
+-----------------------------------------
+P0008       6       8     3     26     35
+P0006       9      15     4     34     43
+P0014       8      13     4     35     43
+
+Parcels loaded : 3
+Total weight   : 36 / 40 kg
+Total value    : 121
+
+STEP 3 - Dijkstra shortest distance from depot to each stop:
+  Depot ->   6:  126.66 km   path: 0 -> 6
+  Depot ->   8:   17.55 km   path: 0 -> 8
+  Depot ->   9:  144.06 km   path: 0 -> 7 -> 2 -> 9
+
+STEP 4 - Nearest neighbour visiting order:
+  0 -> 8 -> 6 -> 9 -> 0
+
+Full road route (10 nodes):
+  0 -> 8 -> 7 -> 2 -> 1 -> 6 -> 9 -> 2 -> 7 -> 0
+
+Total route length (from distance matrix)  : 316.64 km
+Total route length (adding road by road)   : 316.64 km
+
+Runtime of each step:
+  sorting   :     0.009 ms
+  knapsack  :     0.018 ms
+  dijkstra  :     0.054 ms
+  tsp       :     0.008 ms
+
+Route picture saved to outputs/route_small_trip3.png
+Parcels left after trip 3: 2
+
+================ TRIP 4 ================
+
+STEP 1 - Parcels sorted by deadline (merge sort), first 10:
+ID       Dest  Wt(kg)  Prio  DL(h)  Value
+-----------------------------------------
+P0007       5      15     1      3     21
+P0004      10      11     2     29     24
+
+STEP 2 - Knapsack DP on the 2 most urgent parcels (van capacity = 40 kg)
+
+Selected parcels:
+ID       Dest  Wt(kg)  Prio  DL(h)  Value
+-----------------------------------------
+P0007       5      15     1      3     21
+P0004      10      11     2     29     24
+
+Parcels loaded : 2
+Total weight   : 26 / 40 kg
+Total value    : 45
+
+STEP 3 - Dijkstra shortest distance from depot to each stop:
+  Depot ->   5:  103.52 km   path: 0 -> 7 -> 5
+  Depot ->  10:   41.51 km   path: 0 -> 10
+
+STEP 4 - Nearest neighbour visiting order:
+  0 -> 10 -> 5 -> 0
+
+Full road route (6 nodes):
+  0 -> 10 -> 7 -> 5 -> 7 -> 0
+
+Total route length (from distance matrix)  : 258.66 km
+Total route length (adding road by road)   : 258.66 km
+
+Runtime of each step:
+  sorting   :     0.005 ms
+  knapsack  :     0.011 ms
+  dijkstra  :     0.048 ms
+  tsp       :     0.007 ms
+
+Route picture saved to outputs/route_small_trip4.png
+Parcels left after trip 4: 0
